@@ -1,0 +1,130 @@
+body{
+    background-color:#f3f4f1;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+h1{
+    color:#1b4332(31, 109, 31);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align:center;
+    text-decoration: underline;
+    letter-spacing: 5px;
+    line-height: 5px;
+    font-size: 45px;
+}
+
+li{
+    display: inline;
+}
+
+p{
+    color:#4b5563;
+}
+
+.parrafo_con_color{
+    color:black;
+}
+
+
+
+.google_fonts{
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+}
+
+.tamaño_imagen{
+    width: 200px;
+}
+
+
+.card{
+    background-color:white;
+    width: 250px;
+    border: 1px solid white ;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px;
+    margin: 20px;
+}
+
+.card img{
+    max-width: 100%;
+}
+
+.contenedor_padre{
+    background-color:#e9ecef(23, 39, 0);
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 740px){
+    body{
+        background-color: green;
+    }
+    header{
+        flex-direction: column;
+        align-items: start;
+
+    }
+
+    h1{
+        font-size: 25px;
+    }
+    li{
+        display: block;
+    }
+}
+
+
+.curiosidades_card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+}
+
+.curiosidades_card img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.texto h3{
+    margin: 0;
+    color: #1b4332;
+}
+
+.texto p{
+    margin-top: 10px;
+    color: #4b5563
+}
+
+.titulo_2{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;   
+}
+h2{
+    margin: 0;
+    color: #1b4332;
+}
